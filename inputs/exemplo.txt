@@ -1,0 +1,4 @@
+A recuperação aumentada por geração (RAG) combina busca em uma base de conhecimento com um modelo de linguagem.
+Embeddings representam trechos de texto como vetores numéricos, permitindo comparar a similaridade semântica entre uma pergunta e os documentos.
+Dividir documentos em trechos menores ajuda a recuperar contexto relevante sem enviar todo o conteúdo ao modelo.
+Uma resposta confiável deve indicar suas fontes e reconhecer quando os documentos não contêm a informação solicitada.
